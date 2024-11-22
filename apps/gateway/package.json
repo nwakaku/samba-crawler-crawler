@@ -48,11 +48,11 @@
   "scripts": {
     "serve": "webpack serve",
     "webpack": "webpack",
-    "dev": "pnpm serve -- --env mode=development",
+    "dev": "node init && pnpm serve -- --env mode=development",
     "prod": "pnpm webpack -- --env mode=production",
     "prod:analyze": "pnpm prod -- --env presets=analyze",
-    "build": "pnpm prod",
-    "start": "pnpm dev"
+    "build": "node init && pnpm prod",
+    "start": "node init && pnpm dev"
   },
   "eslintConfig": {
     "extends": [

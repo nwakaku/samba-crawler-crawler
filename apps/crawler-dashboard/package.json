@@ -27,8 +27,8 @@
     "web-vitals": "^2.1.4"
   },
   "scripts": {
-    "dev": "PORT=3002 react-app-rewired start",
-    "build": "react-app-rewired build",
+    "dev": "node init && PORT=3002 react-app-rewired start",
+    "build": "node init && react-app-rewired build",
     "test": "react-app-rewired test",
     "eject": "react-app-rewired eject"
   },

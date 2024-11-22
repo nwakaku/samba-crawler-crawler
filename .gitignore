@@ -1,6 +1,5 @@
 #IDE
 .idea
-.vscode
 
 storage
 node_modules
@@ -26,3 +25,4 @@ test-keys/
 typedoc-docs/
 
 build
+config.bat
